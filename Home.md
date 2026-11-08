@@ -1,5 +1,7 @@
 # BeebAsm Manual
 
+# This Manual is AI Generated, feel free to report issues
+
 **BeebAsm** is a portable 6502 assembler with BBC Micro style syntax. It reads source code that looks very much like the assembler built into BBC BASIC, and can write its output straight into emulator-ready DFS disc images (`.ssd`).
 
 This wiki is the user manual for **BeebAsm 1.11**.
